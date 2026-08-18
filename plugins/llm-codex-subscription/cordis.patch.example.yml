@@ -1,0 +1,6 @@
+- insert:
+    - id: llm-codex-subscription
+      name: dsh-llm-codex-subscription
+      config:
+        provider: codex-subscription
+        displayName: Codex (ChatGPT Subscription)

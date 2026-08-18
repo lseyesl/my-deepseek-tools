@@ -1,0 +1,10 @@
+node_modules/
+.pnpm-store/
+.planning/
+
+# Local and generated files
+.DS_Store
+*.log
+.env
+.env.local
+.env.*.local

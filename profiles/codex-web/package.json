@@ -1,0 +1,17 @@
+{
+  "name": "dsh-profile-codex-web",
+  "private": true,
+  "dependencies": {
+    "@deepseek-ai/cordis": "4.0.1",
+    "@deepseek-ai/dsh-llm": "0.1.0-rc.7",
+    "dsh-llm-codex-subscription": "link:../../plugins/llm-codex-subscription"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app"
+      ]
+    }
+  }
+}
